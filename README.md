@@ -3,7 +3,7 @@
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
 [![Security: SAST](https://img.shields.io/badge/Security-SAST-green.svg)](#)
 
-OnlyItems 백엔드 소스코드를 위한 **엔터프라이즈급 정적 보안 분석 도구(SAST)**입니다. 
+OnlyItems 백엔드 소스코드를 위한 __엔터프라이즈급 정적 보안 분석 도구(SAST)__ 입니다. 
 코드 내에 숨겨진 보안 취약점과 엔터프라이즈 가이드라인 위반 사항을 배포 전에 선제적으로 탐지합니다.
 
 ---
